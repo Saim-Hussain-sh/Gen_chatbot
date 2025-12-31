@@ -1,0 +1,256 @@
+{
+  "config": {
+    "admin_secret_key": "1234",
+    "admin_phones": [
+      "03020469000",
+      "03029117495"
+    ],
+    "restaurant_name": "RestoBot Fine Dining",
+    "max_admins": 2
+  },
+  "menu": {
+    "Appetizers": {
+      "Spring Rolls": 250,
+      "Garlic Bread": 180,
+      "Chicken Wings": 350,
+      "French Fries": 150,
+      "Onion Rings": 200,
+      "Samosa": 120
+    },
+    "Main Course": {
+      "Chicken Biryani": 450,
+      "Beef Biryani": 500,
+      "Mutton Karahi": 650,
+      "Chicken Karahi": 550,
+      "Butter Chicken": 480,
+      "Dal Makhani": 320,
+      "Palak Paneer": 380,
+      "Beef Nihari": 580,
+      "Fish Tikka": 520,
+      "fried chicken": 900
+    },
+    "Pizza": {
+      "Margherita Pizza": 650,
+      "Pepperoni Pizza": 750,
+      "BBQ Chicken Pizza": 1000,
+      "Vegetable Pizza": 600,
+      "Cheese Lover Pizza": 850
+    },
+    "Burgers": {
+      "Cheese Burger": 400,
+      "Chicken Burger": 380,
+      "Beef Burger": 450,
+      "Veggie Burger": 320,
+      "Plain Burger": 350
+    },
+    "Beverages": {
+      "Coca Cola": 100,
+      "Sprite": 100,
+      "Fanta": 100,
+      "Fresh Lime": 150,
+      "Mango Shake": 200,
+      "Coffee": 180,
+      "Tea": 80,
+      "Mineral Water": 50
+    },
+    "Desserts": {
+      "Ice Cream": 350,
+      "Gulab Jamun": 150,
+      "Kheer": 200,
+      "Chocolate Cake": 350,
+      "Brownie": 280,
+      "Fruit Salad": 220
+    }
+  },
+  "orders": {
+    "03020469000": {
+      "cart": [],
+      "placed": [
+        {
+          "items": [
+            {
+              "item": "Margherita Pizza",
+              "price": 650
+            },
+            {
+              "item": "Pepperoni Pizza",
+              "price": 750
+            },
+            {
+              "item": "BBQ Chicken Pizza",
+              "price": 800
+            },
+            {
+              "item": "Vegetable Pizza",
+              "price": 600
+            },
+            {
+              "item": "Cheese Lover Pizza",
+              "price": 850
+            }
+          ],
+          "total": 3650,
+          "timestamp": "2025-12-18T23:20:48.724165",
+          "order_id": "1",
+          "status": "Pending"
+        }
+      ]
+    },
+    "03014477266": {
+      "cart": [],
+      "placed": [
+        {
+          "items": [
+            {
+              "item": "Fruit Salad",
+              "price": 220
+            },
+            {
+              "item": "Sprite",
+              "price": 100
+            }
+          ],
+          "total": 320,
+          "timestamp": "2025-12-18T23:51:09.783966",
+          "order_id": "1",
+          "status": "delivered"
+        }
+      ]
+    },
+    "03123456789": {
+      "cart": [],
+      "placed": [
+        {
+          "items": [
+            {
+              "item": "Chocolate Cake",
+              "price": 350,
+              "quantity": 6
+            },
+            {
+              "item": "Brownie",
+              "price": 280,
+              "quantity": 4
+            }
+          ],
+          "total": 3220,
+          "timestamp": "2025-12-26T22:58:57.002797",
+          "order_id": "1",
+          "status": "Pending"
+        },
+        {
+          "items": [
+            {
+              "item": "Chocolate Cake",
+              "price": 350,
+              "quantity": 6
+            },
+            {
+              "item": "Brownie",
+              "price": 280,
+              "quantity": 4
+            }
+          ],
+          "total": 3220,
+          "timestamp": "2025-12-26T23:19:38.162179",
+          "order_id": "2",
+          "status": "Pending"
+        },
+        {
+          "order_id": "d809a13d",
+          "items": [
+            {
+              "item": "Fruit Salad",
+              "price": 220,
+              "quantity": 4,
+              "category": "Desserts"
+            }
+          ],
+          "total": 880,
+          "timestamp": "2026-01-01T00:48:24.586663",
+          "status": "Pending"
+        }
+      ]
+    },
+    "03001112233": {
+      "cart": [],
+      "placed": [
+        {
+          "items": [
+            {
+              "item": "Chocolate Cake",
+              "price": 350,
+              "quantity": 1
+            }
+          ],
+          "total": 350,
+          "timestamp": "2025-12-30T19:27:06.665930",
+          "status": "delivered",
+          "order_id": "1"
+        }
+      ]
+    },
+    "03356702738": {
+      "cart": [],
+      "placed": []
+    }
+  },
+  "users": {
+    "03020469000": {
+      "phone": "03020469000",
+      "name": "Saim",
+      "role": "admin"
+    },
+    "03459998877": {
+      "phone": "03459998877",
+      "name": "Aslam",
+      "role": "staff"
+    },
+    "03001112233": {
+      "phone": "03001112233",
+      "name": "Zain",
+      "role": "customer"
+    },
+    "03125554433": {
+      "phone": "03125554433",
+      "name": "Sara",
+      "role": "customer"
+    },
+    "03123456789": {
+      "phone": "03123456789",
+      "role": "customer",
+      "name": "hafiz sahab 69"
+    },
+    "03356702738": {
+      "phone": "03356702738",
+      "role": "customer",
+      "name": "sa"
+    }
+  },
+  "logs": [
+    {
+      "event": "SECURITY_GUARD_BLOCK",
+      "phone": "03125554433",
+      "timestamp": "2025-12-24T02:09:19.352177",
+      "details": "Unauthorized attempt to access Admin-only logic."
+    },
+    {
+      "event": "SECURITY_BLOCK",
+      "phone": "03123456789",
+      "timestamp": "2025-12-25T01:17:34.921568"
+    },
+    {
+      "event": "SECURITY_BLOCK",
+      "phone": "03123456789",
+      "timestamp": "2025-12-30T22:05:27.655340"
+    },
+    {
+      "event": "SECURITY_BLOCK",
+      "phone": "03123456789",
+      "name": "hafiz sahab 69",
+      "role": "customer",
+      "attempted_command": "update price ice cream | 500",
+      "timestamp": "2026-01-01T01:00:56.358210"
+    }
+  ]
+}
